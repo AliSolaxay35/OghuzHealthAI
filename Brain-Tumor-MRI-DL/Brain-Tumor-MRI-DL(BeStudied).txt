@@ -1,0 +1,76 @@
+Brain Tumor MRI Deep Learning Project
+
+This Folder Named "Brain-Tumor-MRI-DL" Is Part Of The OghuzHealthAI Repository.
+
+Project Structure Includes:
+
+1. Brain-Tumor-MRI-DL.py  
+   Main Python Script For VS Code Execution.
+
+2. Brain-Tumor-MRI-DL-Colab.ipynb  
+   Google Colab Version Of The Project Notebook.
+
+3. Brain-Tumor-MRI-DL-Local.ipynb  
+   Jupyter Notebook Version For Local Execution.
+
+4. Brain-Tumor-MRI-DL(BeStudied).txt  
+   This Documentation File Containing Project Overview And Instructions.
+
+Project Description:
+
+This Project Implements A Convolutional Neural Network (CNN) Model To Classify Brain Tumor MRI Images Into Four Categories:
+
+- Glioma  
+- Meningioma  
+- Pituitary  
+- No Tumor  
+
+Dataset Information:
+
+Dataset Name: Brain Tumor MRI Dataset  
+Source: Kaggle  
+Dataset Link:  
+https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset  
+
+The Dataset Size Is Approximately 157MB And Is Not Included In This Repository Due To GitHub File Size Considerations.
+
+How To Obtain The Dataset:
+
+Users Can Download The Dataset In Three Ways:
+
+1. Manual Download From Kaggle Website  
+2. Using Kaggle API  
+3. Using KaggleHub Within Google Colab  
+
+Model Information:
+
+The Trained Model File "Brain-Tumor-MRI-DL.h5" Has A Size Of Approximately 55MB And Is Not Included In This Repository.
+
+Reason For Exclusion:
+To Keep The Repository Lightweight, Clean, And Professional.
+
+Users Can Train The Model Themselves Using The Provided Code And Notebooks.  
+After Training, The Model Can Be Saved And Downloaded Locally.
+
+Model Performance:
+
+The Baseline CNN Model Achieved Approximately 85% Test Accuracy Using Standard Training Configuration.
+
+Project Goal:
+
+This Project Demonstrates Practical Deep Learning Implementation In Medical Image Classification As Part Of The OghuzHealthAI Initiative.
+
+Future Improvements May Include:
+
+- Data Augmentation  
+- Transfer Learning  
+- Model Optimization  
+- Accuracy Enhancement  
+
+Author:
+
+AliSolaxay35(AS35WLT)
+
+Thank You.
+
+ 
