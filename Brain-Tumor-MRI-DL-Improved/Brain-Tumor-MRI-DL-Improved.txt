@@ -1,0 +1,95 @@
+Brain-Tumor-MRI-DL-Improved Project Overview
+
+This Folder Contains The Brain-Tumor-MRI-DL-Improved Project, Which Implements Deep Learning Models To Classify Brain MRI Images Into Four Categories:
+
+- Glioma
+- Meningioma
+- Pituitary
+- No Tumor
+
+This Project Includes Multiple Versions Of The Code For Different Environments:
+
+1) Brain-Tumor-MRI-DL-Improved-Colab.ipynb
+   Google Colab Version
+   GPU Optimized
+   Includes Training And Saving The Model (.keras / .h5)
+
+2) Brain-Tumor-MRI-DL-Improved-Local.ipynb
+   Jupyter Notebook Version
+   Designed For Local CPU Execution
+   Modular CNN Architecture
+   Supports Training And Inference
+
+3) Brain-Tumor-MRI-DL-Improved.py
+   Professional VS Code Version
+   Modular Structure
+   Train Or Load Option
+   Saves Model In .keras Format
+
+4) Brain-Tumor-MRI-DL-TransferLearning.py
+   Transfer Learning Version Using MobileNetV2
+   Pretrained On ImageNet
+   Higher Accuracy
+   CPU Compatible
+   Saved As .keras Model
+
+------------------------------------------------------------
+
+Dataset Used
+
+- Brain Tumor MRI Dataset (Four Classes)
+- Dataset Downloaded Manually Or Using Kaggle API / KaggleHub
+- Dataset Folder Name Inside Project: Brain Tumor MRI
+- Contains Training And Testing Folders
+
+Official Dataset Download Link From Kaggle:
+
+https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset
+
+Users Must Download The Dataset Separately Due To Size Limitations And Kaggle Licensing Policies.
+
+------------------------------------------------------------
+
+Model Files
+
+- Brain-Tumor-MRI-DL-Improved.keras (11MB)
+- Saved Using Keras Modern Format For Inference Or Deployment
+
+⚠ Note:
+Including The Final Trained Model In The Repository Allows Users To Run Predictions Immediately.
+Users Can Also Retrain The Model Using Provided Scripts If Desired.
+
+------------------------------------------------------------
+
+Hardware Notes
+
+- Colab Versions Are Optimized For GPU
+- Local Versions Are CPU Compatible
+- Transfer Learning Version Achieves Higher Accuracy With Less Training Time
+
+------------------------------------------------------------
+
+Purpose
+
+This Repository Demonstrates:
+
+- End-To-End Deep Learning Workflow
+- Modular Python Project Structure
+- CNN And Transfer Learning Implementation
+- Professional Code Organization
+- GitHub Ready Structure
+
+------------------------------------------------------------
+
+Repository Location
+
+- This Folder Will Be Included In The OghuzHealthAI GitHub Repository
+- Model And Dataset Are Properly Documented
+- Users Can Download The Dataset From Kaggle Using The Provided Link
+
+------------------------------------------------------------
+
+Author: AliSolaxay35 (AS35WLT)
+
+Thank You.
+
